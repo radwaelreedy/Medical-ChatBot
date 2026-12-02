@@ -25,8 +25,4 @@ vectorstore = FAISS.from_documents(
 vectorstore.save_local("faiss_index")
 
 
-docsearch = FAISS.load_local(
-    "faiss_index",
-    embeddings,
-    allow_dangerous_deserialization=True
-)
+
