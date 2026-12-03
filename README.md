@@ -69,6 +69,35 @@ http://localhost:8080
 - Persistent conversation memory per user session (via Flask session + `uuid`)
 - Powered by Claude Haiku 4.5 through OpenRouter
 ---
+## Evaluation
+
+Retrieval quality was evaluated on a golden set of 20 questions generated from
+random chunks of the book (`data/generate_golden_set.py`) and scored with
+`data/evaluate_retrieval.py`.
+
+| K  | Hit@K | Recall@K | Precision@K | NDCG@K |
+|----|-------|----------|-------------|--------|
+| 1  | 0.60  | 0.60     | 0.60        | 0.60   |
+| 3  | 0.65  | 0.65     | 0.22        | 0.63   |
+| 5  | 0.75  | 0.75     | 0.15        | 0.67   |
+| 10 | 0.80  | 0.80     | 0.08        | 0.68   |
+
+**MRR:** 0.65
+
+Embedding model: `all-MiniLM-L6-v2` · Vector store: FAISS
+
+### Reproduce
+
+```bash
+python data/generate_golden_set.py
+python data/evaluate_retrieval.py
+```
+
+### Limitations
+
+- Small evaluation set (20 questions), so results are indicative only.
+- Questions were LLM-generated from the chunks themselves, which may favor the retriever.
+- Each question has a single labeled relevant chunk, so Precision@K is capped at 1/K.
 ## Deployment
 
 This project is deployed on [Railway](https://railway.app):
