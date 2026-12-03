@@ -10,6 +10,9 @@
 ![API](https://img.shields.io/badge/API-OpenRouter-6467F2)
 ![Web](https://img.shields.io/badge/Web-Flask-000000?logo=flask&logoColor=white)
 ![Deployment](https://img.shields.io/badge/Deployment-Railway-0B0D0E?logo=railway&logoColor=white)
+![Hit@5](https://img.shields.io/badge/Hit%40%205-75%25-yellow)
+![MRR](https://img.shields.io/badge/MRR-0.65-yellow)
+![NDCG@5](https://img.shields.io/badge/NDCG%40%205-0.67-yellow)
 
 🔗 **Live Demo:** [https://medical-chatbot-production-c62e3020.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
 
