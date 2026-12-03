@@ -1,0 +1,103 @@
+{
+  "summary": {
+    "hit@1": 0.6,
+    "hit@3": 0.65,
+    "hit@5": 0.75,
+    "hit@10": 0.8,
+    "recall@1": 0.6,
+    "recall@3": 0.65,
+    "recall@5": 0.75,
+    "recall@10": 0.8,
+    "precision@1": 0.6,
+    "precision@3": 0.21666666666666665,
+    "precision@5": 0.15000000000000002,
+    "precision@10": 0.08000000000000002,
+    "ndcg@1": 0.6,
+    "ndcg@3": 0.625,
+    "ndcg@5": 0.6680676558073394,
+    "ndcg@10": 0.684734322474006,
+    "mrr": 0.6488095238095238
+  },
+  "details": [
+    {
+      "query": "What category of brain chemicals is believed to function abnormally in patients experiencing acute bulimia?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What is the advantage of having human sequences in a humanized antibody used for cancer therapy?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What is the typical acetaminophen dosage range for children between 6 and 11 years old, and how frequently should it be administered?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What should diabetic patients do if they observe alterations in their blood or urine test results while using tricyclic antidepressants?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What class of antibiotics used for treating infections should not be combined with isotretinoin due to risk of swelling?",
+      "rank_of_correct_chunk": null
+    },
+    {
+      "query": "In which medical journal did Lewis and Stiles publish their work on managing feline and canine bite injuries?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "Which patient populations are identified as being at increased risk for adverse effects from alpha blockers?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What B vitamin deficiency can lead to Wernicke-Korsakoff syndrome, particularly in individuals with alcohol use disorder?",
+      "rank_of_correct_chunk": 3
+    },
+    {
+      "query": "What type of follow-up test may be performed after a blood infection has been diagnosed, confirmed, and treated to verify that the infection has been eliminated?",
+      "rank_of_correct_chunk": null
+    },
+    {
+      "query": "Name three non-nucleoside reverse transcriptase inhibitors that are available as antiretroviral agents.",
+      "rank_of_correct_chunk": 7
+    },
+    {
+      "query": "What physiological consequence occurs when stool remains in the rectum for an extended period?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What does Atkins claim about the relationship between vegan diets and carbohydrate content?",
+      "rank_of_correct_chunk": null
+    },
+    {
+      "query": "What class of medication works by reducing the production of male sex hormones and is prescribed for women who have not responded to alternative treatment options?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What percentage of the population experiences acne during their teenage and early adult years?",
+      "rank_of_correct_chunk": 4
+    },
+    {
+      "query": "What diagnostic methods can be used to identify HIV infection in infants under 18 months of age?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "Which medical conditions should be disclosed to a physician before starting treatment with ACE inhibitors?",
+      "rank_of_correct_chunk": 4
+    },
+    {
+      "query": "What chemical compound present in red blood cells is responsible for carrying oxygen throughout the body?",
+      "rank_of_correct_chunk": null
+    },
+    {
+      "query": "What type of output device is typically used in neurofeedback equipment?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "In which journal was an article about evaluating common breast problems for primary care providers published in early 1998?",
+      "rank_of_correct_chunk": 1
+    },
+    {
+      "query": "What is the success rate of balloon dilation as a treatment for achalasia?",
+      "rank_of_correct_chunk": 1
+    }
+  ]
+}

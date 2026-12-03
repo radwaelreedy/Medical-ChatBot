@@ -1,0 +1,202 @@
+[
+  {
+    "query": "What category of brain chemicals is believed to function abnormally in patients experiencing acute bulimia?",
+    "ground_truth_answer": "Neurotransmitters",
+    "relevant_chunk_ids": [
+      "733380fe-74b8-4310-a0a7-be069a7cf56e"
+    ],
+    "relevant_chunk_text": "lies. Research shows that certain brain chemicals, known\nas neurotransmitters, may function abnormally in acutely\nill bulimia patients. Scientists also believe there may be a\nlink between bulimia and other psychiatric problems,\nsuch as depression and OCD. Environmental influences\ninclude participation in work or sports that emphasize\nthinness, such as modeling, dancing, or gymnastics. Fam-\nily pressures also may play a role. One study found that",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 625
+  },
+  {
+    "query": "What is the advantage of having human sequences in a humanized antibody used for cancer therapy?",
+    "ground_truth_answer": "Human sequences reduce the immune response against the antibody itself and help ensure that human immune system cell-destroying mechanisms are properly triggered.",
+    "relevant_chunk_ids": [
+      "2cb99c5a-0d30-430c-aff2-e1bca58e49c6"
+    ],
+    "relevant_chunk_text": "ing that the regions that bind CD52, located on the tips of\nthe Y branches, are derived from rat antibodies, but the\nrest of the antibody is human sequence. The presence of\nthe human sequences helps to reduce the immune\nresponse by the patient against the antibody itself, a\nproblem seen when complete mouse antibodies are used\nfor cancer therapies. The human sequences also help to\nensure that the various cell-destroying mechanisms of\nthe human immune system are properly triggered with",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 115
+  },
+  {
+    "query": "What is the typical acetaminophen dosage range for children between 6 and 11 years old, and how frequently should it be administered?",
+    "ground_truth_answer": "150-300 mg, three to four times a day",
+    "relevant_chunk_ids": [
+      "6c5403cc-cea5-46b2-a5f5-5afac91aeaaf"
+    ],
+    "relevant_chunk_text": "Because the drug can potentially harm the liver, people\nwho drink alcohol in large quantities should take consid-\nerably less acetaminophen and possibly should avoid the\ndrug completely.\nFor children ages 6-11 years, the usual dose is 150-\n300 mg, three to four times a day. Check with a physician\nfor dosages for children under age 6 years.\nPrecautions\nNever take more than the recommended dosage of\nacetaminophen unless told to do so by a physician or\ndentist.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 32
+  },
+  {
+    "query": "What should diabetic patients do if they observe alterations in their blood or urine test results while using tricyclic antidepressants?",
+    "ground_truth_answer": "They should check with their physicians.",
+    "relevant_chunk_ids": [
+      "8d8e077a-e52b-4a30-b5cb-8d8f1c952180"
+    ],
+    "relevant_chunk_text": "feeding should check with their physicians before using\ntricyclic antidepressants.\nDIABETES. Tricyclic antidepressants may affect\nblood sugar levels. Diabetic patients who notice changes\nin blood or urine test results while taking this medicine\nshould check with their physicians.\nOTHER MEDICAL CONDITIONS. Before using tri-\ncyclic antidepressants, people with any of these medical\nproblems should make sure their physicians are aware of\ntheir conditions:\n• current or past alcohol or drug abuse",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 273
+  },
+  {
+    "query": "What class of antibiotics used for treating infections should not be combined with isotretinoin due to risk of swelling?",
+    "ground_truth_answer": "Tetracyclines",
+    "relevant_chunk_ids": [
+      "1f5cb13c-4609-4f39-a793-3ae89ce36577"
+    ],
+    "relevant_chunk_text": "this medicine with isotretinoin increases side effects.\n• tretinoin (Retin-A, Renova). Using this medicine with\nisotretinoin increases side effects.\n• vitamin A or any medicine containing vitamin A. Using\nany vitamin A preparations with isotretinoin increases\nside effects. Do not take vitamin supplements contain-\ning vitamin A while taking isotretinoin.\n• tetracyclines (used to treat infections). Using these medi-\ncines with isotretinoin increases the chance of swelling",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 242
+  },
+  {
+    "query": "In which medical journal did Lewis and Stiles publish their work on managing feline and canine bite injuries?",
+    "ground_truth_answer": "American Family Physician",
+    "relevant_chunk_ids": [
+      "9e9bc09e-8480-424f-bfbd-081d6bab1c24"
+    ],
+    "relevant_chunk_text": "Resources\nBOOKS\nKizer, Kenneth W. “Animal Bites.” In Infectious Diseases. 2nd\ned. Ed. Sherwood L. Gorbach, John G. Bartlett, and Neil\nR. Blacklow. Philadelphia: W. B. Saunders, 1998.\nPERIODICALS\nDumyati, Ghinwa K., Nayef El-Daher, and C. Richard Magnussen.\n“Animal and Human Bite Wounds: Immunization, Prophylax-\nis, and Treatment.”Consultant37 (June 1997): 1501.\nLewis, Katherine T., and Melissa Stiles. “Management of Cat\nand Dog Bites.”American Family Physician 52 (August\n1995): 479.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 221
+  },
+  {
+    "query": "Which patient populations are identified as being at increased risk for adverse effects from alpha blockers?",
+    "ground_truth_answer": "People with kidney disease, liver disease, and older people are at increased risk for adverse effects from alpha blockers.",
+    "relevant_chunk_ids": [
+      "24897e44-75dc-4d20-883b-5f71ac87df22"
+    ],
+    "relevant_chunk_text": "Some people may feel drowsy or less alert when\nusing these drugs. They should accordingly avoid driving\nor performing activities that require full attention.\nPeople diagnosed with kidney disease or liver disease\nmay also be more sensitive to alpha blockers. They should\ninform their physicians about these conditions if alpha\nblockers are prescribed. Older people may also be more\nsensitive and may be more likely to have unwanted side\neffects, such as fainting, dizziness, and lightheadedness.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 142
+  },
+  {
+    "query": "What B vitamin deficiency can lead to Wernicke-Korsakoff syndrome, particularly in individuals with alcohol use disorder?",
+    "ground_truth_answer": "Thiamine",
+    "relevant_chunk_ids": [
+      "d3877f03-63b1-4624-b2d7-c771b0d62035"
+    ],
+    "relevant_chunk_text": "involved, numbness, tingling, and pain are promi-\nnent, and if motor nerves are involved, the patient\nexperiences weakness.\nThiamine —A B vitamin essential for the body to\nprocess carbohydrates and fats. Alcoholics may suf-\nfer complications (including Wernike-Korsakoff syn-\ndrome) from a deficiency of this vitamin.\nWernicke-Korsakoff syndrome —A combination of\nsymptoms, including eye-movement problems,\ntremors, and confusion, that is caused by a lack of",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 107
+  },
+  {
+    "query": "What type of follow-up test may be performed after a blood infection has been diagnosed, confirmed, and treated to verify that the infection has been eliminated?",
+    "ground_truth_answer": "An additional blood culture",
+    "relevant_chunk_ids": [
+      "2f3f3dcd-9252-464e-8877-8c1f3abf5578"
+    ],
+    "relevant_chunk_text": "carditis (an infection of the inner layer of the heart).\nBoth of these infections leak bacteria into the blood.\nAfter a blood infection has been diagnosed, con-\nfirmed by culture, and treated, an additional blood cul-\nture may be done to make sure the infection is gone.\nDescription\nCulture strategies\nThere are many variables involved in performing a\nblood culture. Before the person’s blood is drawn, the\nphysician must make several decisions based on a knowl-",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 535
+  },
+  {
+    "query": "Name three non-nucleoside reverse transcriptase inhibitors that are available as antiretroviral agents.",
+    "ground_truth_answer": "Nevirapine, delavirdine, and efavirin",
+    "relevant_chunk_ids": [
+      "4a48a48c-b490-4a17-a8bb-54004fb31ed1"
+    ],
+    "relevant_chunk_text": "a new class of antiretroviral agents. Three are available,\nnevirapine, which was approved first, delavirdine and\nefavirin.\nTreatment guidelines for these agents are in constant\nchange as new medications are developed and intro-\nduced. Two principles currently guide doctors in working\nout drug regimens for AIDS patients: using combinations\nof drugs rather than one medication alone; and basing\ntreatment decisions on the results of the patient’s viral\nload tests.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 93
+  },
+  {
+    "query": "What physiological consequence occurs when stool remains in the rectum for an extended period?",
+    "ground_truth_answer": "The rectum absorbs more water from the stool, making it harder and more difficult to pass.",
+    "relevant_chunk_ids": [
+      "0e748028-3bec-46d5-88c1-ef30144f6681"
+    ],
+    "relevant_chunk_text": "needed to initiate a movement.\nIt is also important for the patient to recognize the\nurge to defecate and to respond right away to that urge.\nThe longer stool sits in the rectum, the more water the\nrectum will absorb from it, making it harder and more\ndifficult to pass.\nNormal results\nWith patience and diligence, normal bowel habits\nand the health that comes with them will return in most\npatients.\nGALE ENCYCLOPEDIA OF MEDICINE 2 565\nBowel training",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 578
+  },
+  {
+    "query": "What does Atkins claim about the relationship between vegan diets and carbohydrate content?",
+    "ground_truth_answer": "Atkins states that vegan diets are too high in carbohydrates.",
+    "relevant_chunk_ids": [
+      "f057512f-dbb6-4204-b0f6-16a4b38dd413"
+    ],
+    "relevant_chunk_text": "tein derived from animal products. Also, vegans cannot\nfollow this diet, since a vegan diet is too high in carbohy-\ndrates, according to Atkins. Instead, he recommends veg-\netarians with a serious weight problem give up vegetari-\nanism, or at least include fish in their diet.\nSide effects\nAccording to Atkins, the diet causes no adverse side\neffects. Many health care professionals disagree. In a fact\nsheet for the Healthcare Reality Check Web site",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 415
+  },
+  {
+    "query": "What class of medication works by reducing the production of male sex hormones and is prescribed for women who have not responded to alternative treatment options?",
+    "ground_truth_answer": "Anti-androgens",
+    "relevant_chunk_ids": [
+      "fc6a8a8b-333a-44e3-a03a-d98c76411746"
+    ],
+    "relevant_chunk_text": "pregnancy since it causes birth defects.\nAnti-androgens, drugs that inhibit androgen produc-\ntion, are used to treat women who are unresponsive to\nother therapies. Certain types of oral contraceptives (for\nKEY TERMS\nAndrogens —Male sex hormones that are linked\nwith the development of acne.\nAntiandrogens—Drugs that inhibit the production\nof androgens.\nAntibiotics—Medicines that kill bacteria.\nComedo—A hard plug composed of sebum and\ndead skin cells. The mildest type of acne.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 39
+  },
+  {
+    "query": "What percentage of the population experiences acne during their teenage and early adult years?",
+    "ground_truth_answer": "Nearly 85% of people develop acne between the ages of 12-25 years",
+    "relevant_chunk_ids": [
+      "bdfc5750-b716-4bf4-b7a2-62eaaa77ff42"
+    ],
+    "relevant_chunk_text": "age, it usually begins at puberty and worsens during ado-\nlescence. Nearly 85% of people develop acne at some time\nbetween the ages of 12-25 years. Up to 20% of women\ndevelop mild acne. It is also found in some newborns.\nThe sebaceous glands lie just beneath the skin’s sur-\nface. They produce an oil called sebum, the skin’s natural\nmoisturizer. These glands and the hair follicles within\nwhich they are found are called sebaceous follicles.\nThese follicles open onto the skin through pores. At",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 37
+  },
+  {
+    "query": "What diagnostic methods can be used to identify HIV infection in infants under 18 months of age?",
+    "ground_truth_answer": "Direct culture of the HIV virus, PCR testing, and p24 antigen testing",
+    "relevant_chunk_ids": [
+      "e707b3f8-d3da-4db0-bd96-067b9bad638e"
+    ],
+    "relevant_chunk_text": "birth process. Public health experts recommend the test-\ning and monitoring of all children born to mothers with\nHIV . Diagnostic testing in children older than 18 months\nis similar to adult testing, with ELISA screening con-\nfirmed by Western blot. Younger infants can be diagnosed\nby direct culture of the HIV virus, PCR testing, and p24\nantigen testing. These techniques allow a pediatrician to\nidentify 50% of infected children at or near birth, and",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 99
+  },
+  {
+    "query": "Which medical conditions should be disclosed to a physician before starting treatment with ACE inhibitors?",
+    "ground_truth_answer": "Diabetes, heart or blood vessel disease, recent heart attack or stroke, liver disease, kidney disease, kidney transplant, scleroderma, and systemic lupus erythematosus (SLE)",
+    "relevant_chunk_ids": [
+      "ac68b7ae-18a7-4577-a916-25d9ae8c2d8e"
+    ],
+    "relevant_chunk_text": "BREASTFEEDING. Some ACE inhibitors pass into\nbreast milk. Women who are breastfeeding should check\nwith their physicians before using ACE inhibitors.\nOTHER MEDICAL CONDITIONS. Before using ACE\ninhibitors, people with any of these medical problems\nshould make sure their physicians are aware of their con-\nditions:\n• diabetes\n• heart or blood vessel disease\n• recent heart attack or stroke\n• liver disease\n• kidney disease\n• kidney transplant\n• scleroderma\n• systemic lupus erythematosus (SLE)",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 217
+  },
+  {
+    "query": "What chemical compound present in red blood cells is responsible for carrying oxygen throughout the body?",
+    "ground_truth_answer": "Hemoglobin",
+    "relevant_chunk_ids": [
+      "d6e09072-c04c-4ea8-9292-c36cdaeceee0"
+    ],
+    "relevant_chunk_text": "avoid anemic hypoxia, although more severe anemic\nstates are usually caused by disease or bleeding. Main-\ntaining good cardiovascular health through proper diet\nand exercise is a good first step to avoiding the most\nKEY TERMS\nAmnesia—Loss of memory often traceable to brain\ntissue damage.\nAnoxemia —An extreme lack of oxygen in the\nblood.\nHemoglobin —A chemical found in red blood\ncells that transports oxygen.\nMyoclonus—Involuntary contractions of a muscle\nor group of muscles.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 230
+  },
+  {
+    "query": "What type of output device is typically used in neurofeedback equipment?",
+    "ground_truth_answer": "A monitor",
+    "relevant_chunk_ids": [
+      "a62c5ecd-ec97-4a9a-819a-a4250525ca8b"
+    ],
+    "relevant_chunk_text": "success in substance abuse treatment.\nThrough brain wave manipulation, neurofeedback\ncan be useful in treating a variety of disorders that are\nsuspected or proven to impact brain wave patterns, such\nas epilepsy, attention-deficit disorder, migraine\nheadaches, anxiety, depression, traumatic brain injury,\nand sleep disorders. The equipment used for neurofeed-\nback usually uses a monitor as an output device. The\nmonitor displays specific patterns that the patient",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 496
+  },
+  {
+    "query": "In which journal was an article about evaluating common breast problems for primary care providers published in early 1998?",
+    "ground_truth_answer": "CA: A Journal for Clinicians",
+    "relevant_chunk_ids": [
+      "f3d7842a-c4c7-40e6-9987-0527b4650961"
+    ],
+    "relevant_chunk_text": "2nd ed. Reading, MA: Addison-Wesley, 1995.\nPERIODICALS\nBassett, Lawrence, et al. “Stereotactic Core-Needle Biopsy of\nthe Breast.”CA: A Journal for Clinicians 47 (May/June\n1997): 171-190.\nCady, Blake, et al. “Evaluation of Common Breast Problems:\nGuidance for Primary Care Providers.”CA:A Journal for\nClinicians 48 (Jan./Feb. 1998): 49-63.\nCastleman, Michael. “News About Breast Cancer That Could\nSave Your Life.”Family Circle, 11 (13 May 1997): 60-65.\nKEY TERMS",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 590
+  },
+  {
+    "query": "What is the success rate of balloon dilation as a treatment for achalasia?",
+    "ground_truth_answer": "About 70% of patients",
+    "relevant_chunk_ids": [
+      "4e94bbc6-5deb-4d72-8da4-f5c72bac02db"
+    ],
+    "relevant_chunk_text": "like those of achalasia. Cancer of the esophagus occurs\nas a complication of achalasia in 2-7% of patients.\nTreatment\nThe first-line treatment for achalasia is balloon dila-\ntion. In this procedure, an inflatable membrane or bal-\nloon is passed down the esophagus to the sphincter and\ninflated to force the sphincter open. Dilation is effective\nin about 70% of patients.\nThree other treatments are used for achalasia when\nballoon dilation is inappropriate or unacceptable.",
+    "expected_source": "data\\Medical_book.pdf",
+    "page": 33
+  }
+]

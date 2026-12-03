@@ -98,6 +98,7 @@ python data/evaluate_retrieval.py
 - Small evaluation set (20 questions), so results are indicative only.
 - Questions were LLM-generated from the chunks themselves, which may favor the retriever.
 - Each question has a single labeled relevant chunk, so Precision@K is capped at 1/K.
+
 ## Deployment
 
 This project is deployed on [Railway](https://railway.app):
