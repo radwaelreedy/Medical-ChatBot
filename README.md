@@ -9,7 +9,6 @@
 ![LLM](https://img.shields.io/badge/LLM-Claude%20Haiku%204.5-D97757?logo=anthropic&logoColor=white)
 ![API](https://img.shields.io/badge/API-OpenRouter-6467F2)
 ![Web](https://img.shields.io/badge/Web-Flask-000000?logo=flask&logoColor=white)
-![Server](https://img.shields.io/badge/Server-Gunicorn-499848?logo=gunicorn&logoColor=white)
 ![Deployment](https://img.shields.io/badge/Deployment-Railway-0B0D0E?logo=railway&logoColor=white)
 
 🔗 **Live Demo:** [https://medical-chatbot-production-c62e3020.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
