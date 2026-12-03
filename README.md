@@ -6,6 +6,7 @@
 ![Vector Store](https://img.shields.io/badge/Vector%20Store-FAISS-0467DF)
 ![Models](https://img.shields.io/badge/Models-Hugging%20Face-FFD21E?logoColor=black)
 ![Web](https://img.shields.io/badge/Web-Flask-000000?logo=flask&logoColor=white)
+![Deployment](https://img.shields.io/badge/Deployment-Railway-0B0D0E?logo=railway&logoColor=white)
 
 # How to run?
 ### STEPS:
