@@ -1,11 +1,15 @@
 # Medical-ChatBot
 
+> A medical question-answering chatbot built with LangChain. It retrieves relevant passages from medical documents using FAISS and Hugging Face embeddings, and generates answers with Claude Haiku 4.5 through OpenRouter. Served as a Flask web app deployed on Railway.
 
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-LangChain-1C3C3C)
 ![Vector Store](https://img.shields.io/badge/Vector%20Store-FAISS-0467DF)
 ![Models](https://img.shields.io/badge/Models-Hugging%20Face-FFD21E?logoColor=black)
+![LLM](https://img.shields.io/badge/LLM-Claude%20Haiku%204.5-D97757?logo=anthropic&logoColor=white)
+![API](https://img.shields.io/badge/API-OpenRouter-6467F2)
 ![Web](https://img.shields.io/badge/Web-Flask-000000?logo=flask&logoColor=white)
+![Server](https://img.shields.io/badge/Server-Gunicorn-499848?logo=gunicorn&logoColor=white)
 ![Deployment](https://img.shields.io/badge/Deployment-Railway-0B0D0E?logo=railway&logoColor=white)
 
 🔗 **Live Demo:** [https://medical-chatbot-production-c62e3020.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
