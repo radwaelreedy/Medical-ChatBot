@@ -67,14 +67,15 @@ http://localhost:8080
 - Powered by Claude Haiku 4.5 through OpenRouter
 ---
 ## Deployment
+
 This project is deployed on [Railway](https://railway.app):
+
 1. Push your code to GitHub.
 2. Create a new **Project** on Railway and connect it to your repository.
-3. Railway will detect the Python app automatically. Make sure your **Start Command** is:
-```bash
-   gunicorn --bind 0.0.0.0:$PORT app:app
-```
-   (or `python app.py` if not using Gunicorn — see note below)
+3. Railway will detect the Python app automatically and run it with:
+   ```bash
+   python app.py
+   ```
 4. Add the following environment variables in the Railway dashboard (Variables tab):
    - `OPENROUTER_API_KEY`
    - `FLASK_SECRET_KEY`
