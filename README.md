@@ -8,7 +8,7 @@
 ![Web](https://img.shields.io/badge/Web-Flask-000000?logo=flask&logoColor=white)
 ![Deployment](https://img.shields.io/badge/Deployment-Railway-0B0D0E?logo=railway&logoColor=white)
 
-🔗 **Live Demo:** [https://your-app.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
+🔗 **Live Demo:** [https://medical-chatbot-production-c62e3020.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
 
 # How to run?
 ### STEPS:
