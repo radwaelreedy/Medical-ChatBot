@@ -1,4 +1,12 @@
 # Medical-ChatBot
+
+
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-LangChain-1C3C3C)
+![Vector Store](https://img.shields.io/badge/Vector%20Store-FAISS-0467DF)
+![Models](https://img.shields.io/badge/Models-Hugging%20Face-FFD21E?logoColor=black)
+![Web](https://img.shields.io/badge/Web-Flask-000000?logo=flask&logoColor=white)
+
 # How to run?
 ### STEPS:
 Clone the repository
