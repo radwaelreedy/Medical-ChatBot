@@ -15,8 +15,7 @@
 ![NDCG@5](https://img.shields.io/badge/NDCG%40%205-0.67-yellow)
 
 ## Screenshots
-
-![Chat Example](image/chat.png)
+<img src="image/chat.png" width="600" alt="Chat Example">
 
 🔗 **Live Demo:** [https://medical-chatbot-production-c62e3020.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
 
