@@ -14,6 +14,10 @@
 ![MRR](https://img.shields.io/badge/MRR-0.65-yellow)
 ![NDCG@5](https://img.shields.io/badge/NDCG%40%205-0.67-yellow)
 
+## Screenshots
+
+![Chat Example](image/chat.png)
+
 🔗 **Live Demo:** [https://medical-chatbot-production-c62e3020.up.railway.app](https://medical-chatbot-production-c62e3020.up.railway.app/)
 
 # How to run?
